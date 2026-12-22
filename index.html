@@ -2,56 +2,105 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
- <meta name="author" content="Khalid Hasan Limon" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Khalid Hasan Limon</title>
-  <meta name="description" content="Profile website of Khalid Hasan Limon>
-<meta property="og:title" content="Khalid Hasan Limon | Profile">
-<meta property="og:description" content="Student web developer portfolio website.">
-<meta property="og:image" content="https://limon115.github.io/profile/preview.jpg">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://limon115.github.io/profile/">
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css" rel="stylesheet" />
+  <meta name="author" content="Khalid Hasan Limon" />
+  <title>Khalid Hasan Limon | Profile</title>
+  <meta name="description" content="Profile website of Khalid Hasan Limon, student web developer." />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:title" content="Khalid Hasan Limon | Profile" />
+  <meta property="og:description" content="Student web developer portfolio website." />
+  <meta property="og:image" content="https://limon115.github.io/profile/preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://limon115.github.io/profile/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Khalid Hasan Limon | Profile" />
+  <meta name="twitter:description" content="Student web developer portfolio website." />
+  <meta name="twitter:image" content="https://limon115.github.io/profile/preview.jpg" />
+
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2338bdf8'/%3E%3Cstop offset='100%25' stop-color='%23818cf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='28' font-weight='700' fill='url(%23g)'%3EKL%3C/text%3E%3C/svg%3E" />
   <meta name="google-site-verification" content="b8GXmk098TWPHhpguMERQd8_SvLfSs_iscY-8jSMTeU" />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
-  <div class="profile-card">
+  <main class="profile-card">
     <div class="image">
-      <img src="Profile.jpg" alt="Profile Image" class="profile-img"/>
+      <img
+        src="Profile.jpg"
+        alt="Portrait of Khalid Hasan Limon"
+        class="profile-img"
+        width="140"
+        height="140"
+        decoding="async"
+      />
     </div>
 
     <div class="text-data">
-      <span class="name">Khalid Hasan Limon</span>
-      <span class="job">Student</span>
+      <h1 class="name">Khalid Hasan Limon</h1>
+      <p class="job">Student</p>
     </div>
 
-    <div class="media-buttons">
-      <a href="https://www.facebook.com/khalidhasan.limon.98" class="link">
-        <i class="bx bxl-facebook-circle"></i>
+    <nav class="media-buttons" aria-label="Social links">
+      <a
+        href="https://www.facebook.com/khalidhasan.limon.98"
+        class="link"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Facebook"
+        title="Facebook"
+      >
+        <i class="bx bxl-facebook-circle" aria-hidden="true"></i>
       </a>
-      
-      <a href="https://github.com/limon115" class="link">
-        <i class="bx bxl-github"></i>
+
+      <a
+        href="https://github.com/limon115"
+        class="link"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="GitHub"
+        title="GitHub"
+      >
+        <i class="bx bxl-github" aria-hidden="true"></i>
       </a>
-      <a href="mailto:khalid.hasan.limon2006@gmail.com" class="link">
-        <i class="bx bxl-gmail"></i>
+
+      <a
+        href="mailto:khalid.hasan.limon2006@gmail.com"
+        class="link"
+        aria-label="Email"
+        title="Email"
+      >
+        <i class="bx bxl-gmail" aria-hidden="true"></i>
       </a>
-    </div>
+    </nav>
 
     <div class="buttons">
-     
-      <button class="button"onclick="window.location.href='mailto:khalid.hasan.limon2006@gmail.com?subject=Feedback on App&body=Hi Limon, I have a suggestion:';">
-  Message
-</button></div>
-    <div class="footer"><footer>
-  <p>&copy; <span id="year"></span> Khalid Hasan Limon.All Rights Reserved.</p>
-</footer>
+      <a
+        class="button"
+        href="mailto:khalid.hasan.limon2006@gmail.com?subject=Hello%20Limon"
+      >
+        <i class="bx bx-envelope" aria-hidden="true"></i>
+        <span>Message</span>
+      </a>
+    </div>
 
-<script>
-  // This automatically grabs the current year
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script></div>
+    <footer class="footer">
+      <p>&copy; <span id="year">2026</span> Khalid Hasan Limon. All rights reserved.</p>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
